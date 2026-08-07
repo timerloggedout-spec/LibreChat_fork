@@ -52,7 +52,11 @@ export {
   getRequestId,
   runAsSystem,
   scopedCacheKey,
+  normalizeTenantId,
+  isReservedTenantId,
+  RESERVED_TENANT_IDS,
   SYSTEM_TENANT_ID,
+  BASE_TENANT_ID,
 } from './config/tenantContext';
 export type { TenantContext } from './config/tenantContext';
 export { dropSupersededTenantIndexes, dropSupersededPromptGroupIndexes } from './migrations';

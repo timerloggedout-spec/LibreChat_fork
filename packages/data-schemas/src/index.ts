@@ -63,4 +63,21 @@ export {
   UnscopedAccessError,
 } from './config/tenantContext';
 export type { TenantContext, Scope } from './config/tenantContext';
+export {
+  dedupeSearchEvents,
+  deleteSearchEvents,
+  enqueueSearchEvents,
+  readSearchEvents,
+  searchEventKey,
+  searchEnqueueEnabled,
+  searchSyncEnabled,
+} from './search/events';
+export type { DrainedSearchEvent, SearchEventInput } from './search/events';
+export {
+  flattenContent,
+  isUnfinished,
+  isIndexableDocument,
+  normalizeSearchText,
+  preprocessObjectForIndex,
+} from './search/document';
 export { dropSupersededTenantIndexes, dropSupersededPromptGroupIndexes } from './migrations';

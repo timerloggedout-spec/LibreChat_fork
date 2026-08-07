@@ -57,6 +57,10 @@ export {
   RESERVED_TENANT_IDS,
   SYSTEM_TENANT_ID,
   BASE_TENANT_ID,
+  createScope,
+  resolveScope,
+  assertScope,
+  UnscopedAccessError,
 } from './config/tenantContext';
-export type { TenantContext } from './config/tenantContext';
+export type { TenantContext, Scope } from './config/tenantContext';
 export { dropSupersededTenantIndexes, dropSupersededPromptGroupIndexes } from './migrations';
